@@ -1,0 +1,90 @@
+ *{
+ margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+}
+
+nav {
+  background: #333;
+  padding: 1em;
+  position: sticky;
+  top: 0;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+#hero {
+  height: 100vh;
+  background: linear-gradient(120deg, #89f7fe, #66a6ff);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  animation: backgroundMove 10s infinite linear;
+}
+
+@keyframes backgroundMove {
+  0% { background-position: 0 0; }
+  100% { background-position: 100% 100%; }
+}
+
+#projects {
+  padding: 50px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.project-card {
+  background: #fff;
+  padding: 20px;
+  margin: 10px;
+  display: inline-block;
+  border: 1px solid #ccc;
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+}
+
+#skills, #contact {
+  padding: 50px;
+  text-align: center;
+}
+
+form input, form textarea {
+  display: block;
+  margin: 10px auto;
+  width: 80%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  padding: 10px 20px;
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
